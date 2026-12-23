@@ -15,6 +15,7 @@ body:
         - Little Leaf
         - Dead Letter Orbit
         - Knock Twice
+        - No Signal, Sir!
         - Other
     validations:
       required: true
