@@ -16,6 +16,7 @@ body:
         - Dead Letter Orbit
         - Knock Twice
         - No Signal, Sir!
+        - A Mouse Was Stirring
         - Other / New App Idea
     validations:
       required: true
